@@ -65,3 +65,13 @@ const SomeComponent = () => {
   }, [currentUser.emailAddress]);
 };
 ```
+
+## License
+
+Licensed under the [MIT License](LICENSE). See [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES) for the licenses of bundled dependencies.
+
+### Checking a release
+
+Run `pnpm build` with the frozen lockfile. The build copies the prebuilt JS client's `THIRD_PARTY_NOTICES` and preserves its legal comments. Review and commit any changes to the notices. React stays external.
+
+Run `pnpm check:licenses` to pack a temporary archive and verify both license files and both bundles. Packing requires a client with its own license and notices. The minimum client version in `package.json` must match the version used to build the release.
