@@ -10,8 +10,8 @@ overrides:
 
 dependencies:
   '@unifygtm/intent-client':
-    specifier: ^1.9.5
-    version: 1.9.5
+    specifier: ^1.9.6
+    version: 1.9.6
   react:
     specifier: ^16.3.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     version: 16.3.0
@@ -1611,8 +1611,8 @@ packages:
     resolution: {integrity: sha512-jg+97EGIcY9AGHJJRaaPVgetKDsrTgbRjQ5Msgjh/DQKEFl0DtyRr/VCOyD1T2R1MNeWPK/u7JoGhlDZnKBAfA==}
     dev: false
 
-  /@unifygtm/intent-client@1.9.5:
-    resolution: {integrity: sha512-omzHMY1Rnt0s8fTF09SctwIgYPBe9yucOoghlMd00sq7oc2zy57H9R5amDZOWtoid00BcjtjxBPyp1epv+8Rsg==}
+  /@unifygtm/intent-client@1.9.6:
+    resolution: {integrity: sha512-g8WlsPrZm+PszDV9CKWBx85jCeiaRt6R2ns8UdPipVF1hwPa1uTUpDbnrxmOSCKJRDUfhFB7CNHuzEFKbxMNNg==}
     dependencies:
       '@types/js-cookie': 3.0.6
       '@types/uuid': 9.0.8
