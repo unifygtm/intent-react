@@ -55,7 +55,7 @@
     "typescript": "^5.4.5"
   },
   "dependencies": {
-    "@unifygtm/intent-client": "^1.9.5"
+    "@unifygtm/intent-client": "^1.9.6"
   },
   "pnpm": {
     "overrides": {
